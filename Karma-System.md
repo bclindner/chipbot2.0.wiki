@@ -12,8 +12,8 @@ Data is stored in the DB file under the `karma` key. Structure should be about a
 {
   "karma": {
     "subjects": {
-      "subject": 10
-      "anothersubject": -100
+      "subject": 10,
+      "anothersubject": -100,
       "otherm": -10000
     }
   }
